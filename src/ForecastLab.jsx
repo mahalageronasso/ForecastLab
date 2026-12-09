@@ -10,30 +10,30 @@ import {
 const ROOMS = 599;
 const DAYS = { Jan: 31, Feb: 28, Mar: 31, Apr: 30, May: 31, Jun: 30, Jul: 31, Aug: 31, Sep: 30, Oct: 31, Nov: 30, Dec: 31 };
 const RAW = [
-  { m: "Jan", y: 2024, occ: 0.792, adr: 1820, note: "High season — Winter tourism peak" },
-  { m: "Feb", y: 2024, occ: 0.831, adr: 1890, note: "Peak season — Pleasant weather, events" },
-  { m: "Mar", y: 2024, occ: 0.814, adr: 1860, note: "High season — Dubai Art Week" },
-  { m: "Apr", y: 2024, occ: 0.748, adr: 1640, note: "Shoulder season begins" },
-  { m: "May", y: 2024, occ: 0.623, adr: 1380, note: "Low season — Heat increases" },
-  { m: "Jun", y: 2024, occ: 0.571, adr: 1260, note: "Low season — Summer heat" },
-  { m: "Jul", y: 2024, occ: 0.546, adr: 1210, note: "Low season — Peak summer" },
-  { m: "Aug", y: 2024, occ: 0.582, adr: 1250, note: "Low season — Still hot" },
-  { m: "Sep", y: 2024, occ: 0.637, adr: 1310, note: "Transition — Weather improving" },
-  { m: "Oct", y: 2024, occ: 0.704, adr: 1540, note: "Shoulder — Events & GITEX" },
-  { m: "Nov", y: 2024, occ: 0.778, adr: 1720, note: "High season — Tourism returns" },
-  { m: "Dec", y: 2024, occ: 0.853, adr: 2100, note: "Peak season — F1 / Holidays" },
-  { m: "Jan", y: 2025, occ: 0.810, adr: 1850, note: "High season — Winter tourism" },
-  { m: "Feb", y: 2025, occ: 0.854, adr: 1940, note: "Peak season — DSF & Valentine's" },
-  { m: "Mar", y: 2025, occ: 0.832, adr: 1900, note: "High season — Events continue" },
-  { m: "Apr", y: 2025, occ: 0.761, adr: 1680, note: "Shoulder season" },
-  { m: "May", y: 2025, occ: 0.638, adr: 1410, note: "Low season — Heat" },
-  { m: "Jun", y: 2025, occ: 0.589, adr: 1290, note: "Low season — Summer" },
-  { m: "Jul", y: 2025, occ: 0.557, adr: 1230, note: "Low season — Peak summer" },
-  { m: "Aug", y: 2025, occ: 0.596, adr: 1270, note: "Low season — Hot weather" },
-  { m: "Sep", y: 2025, occ: 0.652, adr: 1340, note: "Transition — Weather improving" },
-  { m: "Oct", y: 2025, occ: 0.721, adr: 1580, note: "Shoulder — GITEX & Events" },
-  { m: "Nov", y: 2025, occ: 0.794, adr: 1760, note: "High season — Tourism returns" },
-  { m: "Dec", y: 2025, occ: 0.871, adr: 2150, note: "Peak season — F1 / Year-end" },
+  { m: "Jan", y: 2025, occ: 0.791, adr: 1860, note: "High season — Winter tourism" },
+  { m: "Feb", y: 2025, occ: 0.830, adr: 1970, note: "Peak season — DSF & Valentine's" },
+  { m: "Mar", y: 2025, occ: 0.816, adr: 1890, note: "High season — Dubai events" },
+  { m: "Apr", y: 2025, occ: 0.753, adr: 1650, note: "Shoulder season begins" },
+  { m: "May", y: 2025, occ: 0.628, adr: 1400, note: "Low season — Heat increases" },
+  { m: "Jun", y: 2025, occ: 0.582, adr: 1260, note: "Low season — Summer heat" },
+  { m: "Jul", y: 2025, occ: 0.545, adr: 1230, note: "Low season — Peak summer" },
+  { m: "Aug", y: 2025, occ: 0.580, adr: 1280, note: "Low season — Still hot" },
+  { m: "Sep", y: 2025, occ: 0.646, adr: 1310, note: "Transition — Weather improving" },
+  { m: "Oct", y: 2025, occ: 0.704, adr: 1580, note: "Shoulder — GITEX & events" },
+  { m: "Nov", y: 2025, occ: 0.788, adr: 1760, note: "High season — Tourism returns" },
+  { m: "Dec", y: 2025, occ: 0.869, adr: 2120, note: "Peak season — F1 / Holidays" },
+  { m: "Jan", y: 2026, occ: 0.816, adr: 1940, note: "High season — Winter tourism" },
+  { m: "Feb", y: 2026, occ: 0.862, adr: 2040, note: "Peak season — DSF & Valentine's" },
+  { m: "Mar", y: 2026, occ: 0.844, adr: 1970, note: "High season — Events continue" },
+  { m: "Apr", y: 2026, occ: 0.764, adr: 1750, note: "Shoulder season" },
+  { m: "May", y: 2026, occ: 0.638, adr: 1520, note: "Low season — Heat" },
+  { m: "Jun", y: 2026, occ: 0.595, adr: 1380, note: "Low season — Summer" },
+  { m: "Jul", y: 2026, occ: 0.573, adr: 1320, note: "Low season — Peak summer" },
+  { m: "Aug", y: 2026, occ: 0.614, adr: 1370, note: "Low season — Hot weather" },
+  { m: "Sep", y: 2026, occ: 0.674, adr: 1410, note: "Transition — Weather improving" },
+  { m: "Oct", y: 2026, occ: 0.735, adr: 1630, note: "Shoulder — GITEX & events" },
+  { m: "Nov", y: 2026, occ: 0.792, adr: 1820, note: "High season — Tourism returns" },
+  { m: "Dec", y: 2026, occ: 0.877, adr: 2200, note: "Peak season — F1 / Year-end" },
 ].map((d, i) => ({
   ...d, idx: i, label: `${d.m} ${String(d.y).slice(2)}`,
   roomsSold: ROOMS * DAYS[d.m] * d.occ,
@@ -103,11 +103,11 @@ const TOTAL_POINTS = 100;
 const QUESTIONS = [
   // ── Criterion 1: Raw Data & KPI (20) ──
   { id: "q1", crit: "Raw Data & KPI Analysis", section: 1, pts: 4, type: "num",
-    prompt: "Peak occupancy in the dataset (%). Read it from the Data tab.", unit: "%", correct: 87.1, tol: 0.2 },
+    prompt: "Peak occupancy in the dataset (%). Read it from the Data tab.", unit: "%", correct: 87.7, tol: 0.2 },
   { id: "q2", crit: "Raw Data & KPI Analysis", section: 1, pts: 4, type: "num",
-    prompt: "Trough (lowest) occupancy in the dataset (%).", unit: "%", correct: 54.6, tol: 0.2 },
+    prompt: "Trough (lowest) occupancy in the dataset (%).", unit: "%", correct: 54.5, tol: 0.2 },
   { id: "q3", crit: "Raw Data & KPI Analysis", section: 1, pts: 4, type: "num",
-    prompt: "Average 2025 occupancy minus average 2024 occupancy — the year-over-year lift, in percentage points (one decimal).", unit: "pp", correct: 2.0, tol: 0.6 },
+    prompt: "Average 2026 occupancy minus average 2025 occupancy — the year-over-year lift, in percentage points (one decimal).", unit: "pp", correct: 2.1, tol: 0.6 },
   { id: "q4", crit: "Raw Data & KPI Analysis", section: 1, pts: 8, type: "text",
     prompt: "In 2–3 sentences, describe the seasonal pattern a revenue manager must plan around. Reference at least one specific month or season.", rows: 4 },
   // ── Criterion 2: Four Methods (30) ──
@@ -115,14 +115,14 @@ const QUESTIONS = [
     prompt: "Which method sets next period's forecast equal to the most recent actual value?",
     options: ["Naïve", "Moving Average", "Weighted MA", "Exponential Smoothing"], correct: "Naïve" },
   { id: "q6", crit: "Four Forecasting Methods", section: 2, pts: 5, type: "num",
-    prompt: "On the Weighted MA tab, set weights w₁=0.5, w₂=0.3, w₃=0.2. Report the WMA forecast for Jan 2026 (the value the tab shows), in %.", unit: "%", correct: 81.1, tol: 0.8 },
+    prompt: "On the Weighted MA tab, set weights w₁=0.5, w₂=0.3, w₃=0.2. Report the WMA forecast for Jan 2027 (the value the tab shows), in %.", unit: "%", correct: 82.3, tol: 0.8 },
   { id: "q7", crit: "Four Forecasting Methods", section: 2, pts: 10, type: "text",
     prompt: "Choose your own WMA weights (summing to 1.0, with w₁>w₂>w₃) and justify them. Why does the most recent month deserve the weight you gave it at THIS hotel?", rows: 5 },
   { id: "q8", crit: "Four Forecasting Methods", section: 2, pts: 10, type: "text",
     prompt: "On the Exponential Smoothing tab, pick an α you would actually use and explain the trade-off. What does a low α protect you from, and what does it cost you?", rows: 5 },
   // ── Criterion 3: Accuracy (20) ──
   { id: "q9", crit: "Accuracy Evaluation", section: 3, pts: 5, type: "num",
-    prompt: "On the Accuracy tab (holdout Jul–Dec 2025), report the Naïve method's MAPE (%).", unit: "%", correct: 8.08, tol: 0.4 },
+    prompt: "On the Accuracy tab (holdout Jul–Dec 2026), report the Naïve method's MAPE (%).", unit: "%", correct: 7.43, tol: 0.4 },
   { id: "q10", crit: "Accuracy Evaluation", section: 3, pts: 5, type: "mc",
     prompt: "All four methods show a NEGATIVE Mean Error (ME) on the holdout. What does that tell you?",
     options: ["The methods over-forecast (forecast > actual)", "The methods under-forecast (forecast < actual)", "The methods are unbiased", "ME cannot be interpreted this way"],
@@ -131,14 +131,14 @@ const QUESTIONS = [
     prompt: "For one method, RMSE sits noticeably above its MAE. Explain in your own words what that gap signals about the method's errors, and why a revenue manager should care.", rows: 5 },
   // ── Criterion 4: Scenario (15) ──
   { id: "q12", crit: "Scenario Planning", section: 4, pts: 5, type: "num",
-    prompt: "Using your chosen method, state your forecast occupancy for Jan 2026 (%). Any defensible value from your method is accepted; we check it lands in a sane band.", unit: "%", correct: 81, tol: 8 },
+    prompt: "Using your chosen method, state your forecast occupancy for Jan 2027 (%). Any defensible value from your method is accepted; we check it lands in a sane band.", unit: "%", correct: 82, tol: 8 },
   { id: "q13", crit: "Scenario Planning", section: 4, pts: 10, type: "text",
-    prompt: "Build a Q1 2026 projection (Jan/Feb/Mar): for each month give occupancy %, a target ADR in AED, and the resulting RevPAR. Tie your ADR choices to the seasonal/event pattern in the data.", rows: 6 },
+    prompt: "Build a Q1 2027 projection (Jan/Feb/Mar): for each month give occupancy %, a target ADR in AED, and the resulting RevPAR. Tie your ADR choices to the seasonal/event pattern in the data.", rows: 6 },
   // ── Criterion 5: Strategic Recommendations (15) ──
   { id: "q14", crit: "Strategic Recommendations", section: 5, pts: 7, type: "text",
     prompt: "State the single forecasting method you recommend to the GM and defend it with a SPECIFIC number from the Accuracy tab. Then name the biggest risk to your forecast.", rows: 5 },
   { id: "q15", crit: "Strategic Recommendations", section: 5, pts: 8, type: "text",
-    prompt: "Executive summary (4–6 sentences) for the General Manager: method chosen & why, how Q1 2026 compares to Q1 2025, and your single most important pricing recommendation.", rows: 7 },
+    prompt: "Executive summary (4–6 sentences) for the General Manager: method chosen & why, how Q1 2027 compares to Q1 2026, and your single most important pricing recommendation.", rows: 7 },
 ];
 const CRITERIA = [
   { name: "Raw Data & KPI Analysis", pts: 20 },
@@ -251,7 +251,7 @@ export default function ForecastLab() {
   const weights = [w1, w2, w3];
   const wSum = w1 + w2 + w3;
 
-  const seed = (ACTUAL[0] + ACTUAL[1] + ACTUAL[2]) / 3; // Jan–Mar 2024 avg
+  const seed = (ACTUAL[0] + ACTUAL[1] + ACTUAL[2]) / 3; // Jan–Mar 2025 avg
 
   // all forecast series
   const fNaive = useMemo(() => naive(ACTUAL), []);
@@ -259,7 +259,7 @@ export default function ForecastLab() {
   const fWMA = useMemo(() => weightedMA(ACTUAL, weights), [w1, w2, w3]);
   const fES = useMemo(() => expSmooth(ACTUAL, alpha, seed), [alpha]);
 
-  // test window: Jul 2025 (idx 18) → Dec 2025 (idx 23)
+  // test window: Jul 2026 (idx 18) → Dec 2026 (idx 23)
   const TEST_START = 18, TEST_END = 23;
 
   const allMethods = {
@@ -368,7 +368,7 @@ export default function ForecastLab() {
             <Slider label="Smoothing constant α (alpha)" value={alpha} min={0.05} max={0.95} step={0.05} onChange={setAlpha} fmt={(v) => v.toFixed(2)}
               hint="α→0 heavily smoothed & sluggish · α→1 reacts almost like the Naïve method." />
             <div style={{ fontSize: 12.5, color: C.muted, fontFamily: "'DM Mono', monospace", paddingTop: 4 }}>
-              Seed F₁ = avg(Jan–Mar 2024) = {(seed * 100).toFixed(1)}%
+              Seed F₁ = avg(Jan–Mar 2025) = {(seed * 100).toFixed(1)}%
             </div>
           </Controls>
           <MethodTab
@@ -448,12 +448,12 @@ function MethodTab({ title, badge, formula, desc, series, color, insight }) {
 function DataTab() {
   const chartData = RAW.map((d) => ({ label: d.label, occ: +(d.occ * 100).toFixed(1), season: SEASON(d.m), revpar: Math.round(d.revpar) }));
   const avg = (arr) => arr.reduce((a, b) => a + b, 0) / arr.length;
-  const y24 = RAW.filter((d) => d.y === 2024), y25 = RAW.filter((d) => d.y === 2025);
+  const y25 = RAW.filter((d) => d.y === 2025), y26 = RAW.filter((d) => d.y === 2026);
   const stat = [
-    { k: "Avg occupancy 2024", v: pct(avg(y24.map((d) => d.occ))) },
     { k: "Avg occupancy 2025", v: pct(avg(y25.map((d) => d.occ))) },
-    { k: "Peak month", v: "Dec 2025 · 87.1%" },
-    { k: "Trough month", v: "Jul 2024 · 54.6%" },
+    { k: "Avg occupancy 2026", v: pct(avg(y26.map((d) => d.occ))) },
+    { k: "Peak month", v: "Dec 2026 · 87.7%" },
+    { k: "Trough month", v: "Jul 2025 · 54.5%" },
   ];
   return (
     <div style={{ animation: "rise .4s ease both" }}>
@@ -563,7 +563,7 @@ function AccuracyTab({ metricRows, best, allMethods, testStart, testEnd }) {
       <div style={{ fontFamily: "'DM Mono', monospace", fontSize: 11, letterSpacing: 2, color: C.gold, textTransform: "uppercase" }}>The Verdict</div>
       <h2 style={{ fontSize: 27, fontWeight: 800, margin: "3px 0 8px", letterSpacing: -0.4 }}>Which Method Wins?</h2>
       <p style={{ fontSize: 14.5, lineHeight: 1.6, color: "#4a463d", maxWidth: 640, margin: "0 0 8px" }}>
-        We back-test on the holdout window <strong>Jul–Dec 2025</strong>: each method forecasts months it never "saw", and we score the misses. Change any control on the method tabs and these numbers move instantly.
+        We back-test on the holdout window <strong>Jul–Dec 2026</strong>: each method forecasts months it never "saw", and we score the misses. Change any control on the method tabs and these numbers move instantly.
       </p>
 
       {best && (
@@ -608,7 +608,7 @@ function AccuracyTab({ metricRows, best, allMethods, testStart, testEnd }) {
 
       {/* overlay chart */}
       <div style={{ background: C.panel, border: `1px solid ${C.line}`, borderRadius: 14, padding: "20px 16px 12px" }}>
-        <div style={{ fontSize: 13, fontWeight: 600, marginBottom: 6, paddingLeft: 8 }}>All methods vs actual — holdout window (Jul–Dec 2025)</div>
+        <div style={{ fontSize: 13, fontWeight: 600, marginBottom: 6, paddingLeft: 8 }}>All methods vs actual — holdout window (Jul–Dec 2026)</div>
         <ResponsiveContainer width="100%" height={320}>
           <LineChart data={overlay} margin={{ top: 8, right: 16, left: -8, bottom: 4 }}>
             <CartesianGrid strokeDasharray="2 4" stroke={C.line} vertical={false} />
